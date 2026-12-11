@@ -1,5 +1,6 @@
 from django.contrib import admin
-from .models import MuscleGroup, Exercise, TrainingCycle, CycleDay, User
+
+from .models import CycleDay, Exercise, MuscleGroup, TrainingCycle, User
 
 
 @admin.register(MuscleGroup)

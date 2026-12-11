@@ -1,6 +1,16 @@
-from rest_framework import serializers
 from datetime import datetime
-from .models import User, MuscleGroup, Exercise, TrainingCycle, CycleDay, Workout, WorkoutExercise
+
+from rest_framework import serializers
+
+from .models import (
+    CycleDay,
+    Exercise,
+    MuscleGroup,
+    TrainingCycle,
+    User,
+    Workout,
+    WorkoutExercise
+)
 
 
 class UserSerializer(serializers.ModelSerializer):

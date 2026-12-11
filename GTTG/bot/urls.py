@@ -1,10 +1,15 @@
-from django.urls import path, include
+from django.urls import include, path
 from rest_framework.routers import DefaultRouter
+
 from .views import (
-    UserViewSet, MuscleGroupViewSet, ExerciseViewSet,
-    TrainingCycleViewSet, CycleDayViewSet,
-    WorkoutViewSet, WorkoutExerciseViewSet,
-    get_or_create_user,
+    CycleDayViewSet,
+    ExerciseViewSet,
+    MuscleGroupViewSet,
+    TrainingCycleViewSet,
+    UserViewSet,
+    WorkoutExerciseViewSet,
+    WorkoutViewSet,
+    get_or_create_user
 )
 
 router = DefaultRouter()

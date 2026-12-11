@@ -1,15 +1,27 @@
-from rest_framework import viewsets, generics, status
-from rest_framework.response import Response
+from datetime import date
+
+from rest_framework import generics, status, viewsets
 from rest_framework.decorators import api_view
 from rest_framework.exceptions import ValidationError
-from datetime import date
+from rest_framework.response import Response
+
 from .models import (
-    User, MuscleGroup, Exercise, TrainingCycle, CycleDay, Workout, WorkoutExercise
+    CycleDay,
+    Exercise,
+    MuscleGroup,
+    TrainingCycle,
+    User,
+    Workout,
+    WorkoutExercise
 )
 from .serializers import (
-    UserSerializer, MuscleGroupSerializer, ExerciseSerializer,
-    TrainingCycleSerializer, CycleDaySerializer,
-    WorkoutSerializer, WorkoutExerciseSerializer
+    CycleDaySerializer,
+    ExerciseSerializer,
+    MuscleGroupSerializer,
+    TrainingCycleSerializer,
+    UserSerializer,
+    WorkoutExerciseSerializer,
+    WorkoutSerializer
 )
 
 
