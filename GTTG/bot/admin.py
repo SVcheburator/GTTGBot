@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import MuscleGroup, Exercise, TrainingCycle, CycleDay
+from .models import MuscleGroup, Exercise, TrainingCycle, CycleDay, User
 
 
 @admin.register(MuscleGroup)
@@ -24,3 +24,10 @@ class TrainingCycleAdmin(admin.ModelAdmin):
 class CycleDayAdmin(admin.ModelAdmin):
     list_display = ['cycle', 'day_number', 'is_training_day']
     filter_horizontal = ['muscle_groups', 'default_exercises']
+
+@admin.register(User)
+class UserAdmin(admin.ModelAdmin):
+    list_display = ['id', 'telegram_id', 'username', 'current_cycle', 'created_at']
+    list_filter = ['created_at']
+    search_fields = ['username', 'telegram_id']
+    readonly_fields = ['created_at']
